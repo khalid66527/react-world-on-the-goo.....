@@ -1,0 +1,33 @@
+.country{
+    border: 2px solid tomato;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+
+}
+.btn{
+    padding: 10px;
+    background-color: black;
+    border-radius: 10px;
+    /* border: none; */
+    margin-right: 10px;
+    
+}
+.btn:hover{
+    color: tomato;
+    border: 1px solid tomato;
+    background-color: rgb(54, 38, 38);
+}
+
+
+.country-visited{
+    border: 2px solid aqua;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+    
+}
+.btn-visited:hover{
+    color: aqua;
+    border: 1px solid aqua;
+}
